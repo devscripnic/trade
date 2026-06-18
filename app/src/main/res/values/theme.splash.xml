@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Trade.Splash" parent="Theme.SplashScreen">
+
+        <!-- fallback для MIUI -->
+        <item name="android:windowBackground">@color/teal_200</item>
+
+        <!-- Android 12+ -->
+        <item name="windowSplashScreenBackground">@color/teal_200</item>
+
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+
+        <item name="postSplashScreenTheme">@style/Theme.Trade</item>
+
+    </style>
+</resources>
